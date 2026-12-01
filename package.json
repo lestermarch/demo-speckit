@@ -1,0 +1,36 @@
+{
+  "name": "find-biscuits-in-government-offices",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.14.0"
+  },
+  "scripts": {
+    "build:css": "sass --load-path=node_modules src/styles/application.scss src/public/stylesheets/application.css --style=compressed --no-source-map",
+    "dev": "npm run build:css && node --watch src/server.js",
+    "start": "npm run build:css && node src/server.js",
+    "test": "node --test tests/unit tests/integration && playwright test",
+    "test:a11y": "playwright test --grep @a11y",
+    "lint": "eslint . --max-warnings=0",
+    "check": "npm run lint && npm test && npm run test:a11y"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.0",
+    "express": "^5.3.0",
+    "govuk-frontend": "^6.6.0",
+    "helmet": "^8.3.0",
+    "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "@playwright/test": "^1.65.1",
+    "sass": "^1.108.2",
+    "supertest": "^7.3.2"
+  },
+  "overrides": {
+    "cross-spawn": "https://codeload.github.com/moxystudio/node-cross-spawn/tar.gz/f7953ab6a30442d84439e2affb614b6c544b220c"
+  }
+}

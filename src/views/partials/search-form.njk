@@ -1,0 +1,14 @@
+{% from "govuk/components/input/macro.njk" import govukInput %}
+{% from "govuk/components/button/macro.njk" import govukButton %}
+
+<form action="/offices" method="get" novalidate>
+  {{ govukInput({
+    id: "town",
+    name: "town",
+    label: { text: "Town or city" },
+    hint: { text: "Enter the complete town or city name. Do not enter personal information." },
+    value: searchValue,
+    errorMessage: { text: errorMessage } if errorMessage else undefined
+  }) }}
+  {{ govukButton({ text: "Find fictional offices" }) }}
+</form>

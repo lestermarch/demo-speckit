@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "almond-street-office",
+    "name": "Almond Street Office",
+    "town": "Leeds",
+    "address": "1 Sample Street, Leeds",
+    "biscuits": ["Digestives", "Bourbon biscuits"],
+    "lastChecked": "2026-01-15"
+  },
+  {
+    "slug": "cocoa-tin-office",
+    "name": "Cocoa Tin Office",
+    "town": "Leeds",
+    "address": "2 Imaginary Way, Leeds",
+    "biscuits": ["Chocolate biscuits", "Shortbread"],
+    "lastChecked": "2026-02-02"
+  },
+  {
+    "slug": "custard-cream-house",
+    "name": "Custard Cream House",
+    "town": "Bristol",
+    "address": "3 Fiction Road, Bristol",
+    "biscuits": ["Custard creams"],
+    "lastChecked": "2026-01-22"
+  },
+  {
+    "slug": "digestive-registry",
+    "name": "Digestive Registry",
+    "town": "Cardiff",
+    "address": "4 Made-up Street, Cardiff",
+    "biscuits": ["Digestives", "Ginger nuts"],
+    "lastChecked": "2026-03-10"
+  },
+  {
+    "slug": "jammy-dodger-house",
+    "name": "Jammy Dodger House",
+    "town": "Edinburgh",
+    "address": "5 Fictional Crescent, Edinburgh",
+    "biscuits": ["Jammy Dodgers"],
+    "lastChecked": "2026-02-18"
+  },
+  {
+    "slug": "shortbread-office",
+    "name": "Shortbread Office",
+    "town": "Norwich",
+    "address": "6 Example Lane, Norwich",
+    "biscuits": ["Shortbread", "Oat biscuits"],
+    "lastChecked": "2026-03-01"
+  }
+]

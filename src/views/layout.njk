@@ -1,0 +1,56 @@
+{% extends "govuk/template.njk" %}
+{% from "govuk/components/generic-header/macro.njk" import govukGenericHeader %}
+{% from "govuk/components/phase-banner/macro.njk" import govukPhaseBanner %}
+
+{% block pageTitle %}{{ title }} - Find biscuits in government offices (demonstration){% endblock %}
+
+{% block head %}
+  <link rel="stylesheet" href="/stylesheets/application.css">
+{% endblock %}
+
+{% block headIcons %}
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+{% endblock %}
+
+{% block header %}
+  <header class="govuk-template__header">
+    {{ govukGenericHeader({
+      logoText: "Biscuit office finder (demonstration)",
+      url: "/"
+    }) }}
+  </header>
+{% endblock %}
+
+{% block containerStart %}
+  <aside aria-label="Demonstration information">
+    {{ govukPhaseBanner({
+      tag: { text: "DEMO" },
+      text: "Fictional training service, not an official GOV.UK service"
+    }) }}
+    <div class="govuk-width-container fictional-data-warning">
+      <p class="govuk-body">
+        <strong>Fictional demonstration:</strong>
+        all offices, addresses, locations, biscuit availability and stock information are
+        fictional and cannot be relied on.
+      </p>
+    </div>
+  </aside>
+{% endblock %}
+
+{% block govukFooter %}
+  <div class="govuk-footer">
+    <div class="govuk-width-container govuk-footer__meta">
+      <p class="govuk-body govuk-!-margin-bottom-0">
+        This fictional demonstration is not affiliated with GOV.UK or any government office.
+      </p>
+    </div>
+  </div>
+{% endblock %}
+
+{% block bodyEnd %}
+  <script type="module" src="/javascripts/govuk-frontend.min.js"></script>
+  <script type="module" nonce="{{ cspNonce }}">
+    import { initAll } from '/javascripts/govuk-frontend.min.js'
+    initAll()
+  </script>
+{% endblock %}

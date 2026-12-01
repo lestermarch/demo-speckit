@@ -13,8 +13,8 @@ and components, with non-GOV.UK branding and a complete no-JavaScript journey.
 
 ## Technical Context
 
-**Language/Version**: JavaScript on Node.js 26.13.1 LTS, the verified LTS patch on 2026-11-30.
-Pin `26.13.1` in `.nvmrc` and `package.json` `engines.node`; re-check LTS/security status
+**Language/Version**: JavaScript on Node.js 26.14.0 LTS, the current LTS patch verified on
+2026-12-01. Pin `26.14.0` in `.nvmrc` and `package.json` `engines.node`; re-check LTS/security status
 before implementation and update both together if adopting a newer patch.
 
 **Primary Dependencies**: Express, Nunjucks, GOV.UK Frontend installed through npm; Sass,

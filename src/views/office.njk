@@ -1,0 +1,28 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+  <h1 class="govuk-heading-xl">{{ office.name }}</h1>
+  <p class="govuk-body">This is a fictional office entry.</p>
+  <dl class="govuk-summary-list">
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Town or city</dt>
+      <dd class="govuk-summary-list__value">{{ office.town }}</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Invented address</dt>
+      <dd class="govuk-summary-list__value">{{ office.address }}</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Illustrative biscuits</dt>
+      <dd class="govuk-summary-list__value">{{ office.biscuits | join(", ") }}</dd>
+    </div>
+    <div class="govuk-summary-list__row">
+      <dt class="govuk-summary-list__key">Last checked</dt>
+      <dd class="govuk-summary-list__value">
+        <time datetime="{{ office.lastChecked }}">{{ office.formattedLastChecked }}</time>
+        <span class="govuk-hint">Illustrative date only</span>
+      </dd>
+    </div>
+  </dl>
+  <p class="govuk-body"><a class="govuk-link" href="/">Search another town or city</a></p>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "layout.njk" %}
+{% from "govuk/components/error-summary/macro.njk" import govukErrorSummary %}
+
+{% block content %}
+  <h1 class="govuk-heading-xl">There is a problem</h1>
+  {{ govukErrorSummary({
+    titleText: "There is a problem",
+    errorList: [{ text: errorMessage, href: "#town" }],
+    attributes: { tabindex: "-1", autofocus: true }
+  }) }}
+  {% include "partials/search-form.njk" %}
+{% endblock %}

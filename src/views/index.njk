@@ -1,0 +1,10 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+  <h1 class="govuk-heading-xl">{{ title }}</h1>
+  <p class="govuk-body">
+    Search illustrative entries for fictional government offices in a UK town or city.
+    This demonstration does not report real offices or biscuit stock.
+  </p>
+  {% include "partials/search-form.njk" %}
+{% endblock %}

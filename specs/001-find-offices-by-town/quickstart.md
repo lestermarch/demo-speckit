@@ -1,21 +1,20 @@
 # Quickstart and Validation: Find offices by town
 
-This is a plan for the implementation phase; commands below will work only after the
-application, dependencies and tests are created. Use Node.js **26.13.1** and the accompanying
-npm. Re-check the active LTS security release before implementation, updating `.nvmrc` and
-`package.json` together if maintainers adopt a newer patch.
+Use Node.js **26.14.0** LTS and the accompanying npm. Re-check the active LTS security release
+before deployment, updating `.nvmrc` and `package.json` together if maintainers adopt a newer
+patch.
 
-From the project root after implementation:
+From the project root:
 
 ```powershell
 node --version
 npm ci
-npx playwright install
+npx playwright install chromium
 npm run dev
 ```
 
 Open the local address reported by the server. `npm start` starts the non-watch server.
-The committed lockfile is required for `npm ci`; installation does not happen in planning.
+The committed lockfile keeps dependency installation reproducible.
 
 In another terminal:
 

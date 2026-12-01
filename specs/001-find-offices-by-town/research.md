@@ -1,18 +1,18 @@
 # Research: Find offices by town
 
-Research date: 2026-11-30. These are engineering decisions based on published documentation,
+Research date: 2026-12-01. These are engineering decisions based on published documentation,
 not findings from user research.
 
 ## Runtime and dependencies
 
-**Decision**: Use Node.js 26.13.1 LTS exactly in `.nvmrc` and `package.json` engines; install
+**Decision**: Use Node.js 26.14.0 LTS exactly in `.nvmrc` and `package.json` engines; install
 supported compatible Express, Nunjucks, GOV.UK Frontend, Playwright and axe dependencies and
 commit the npm lockfile during implementation.
 
 **Rationale**: The [Node.js release list](https://nodejs.org/en/about/previous-releases)
 identifies Node 26 as an LTS line and
-[26.13.1 as an LTS security release](https://nodejs.org/en/blog/release/v26.13.1).
-Re-check patch status before implementation rather than assuming it remains current.
+[26.14.0 as the current LTS release](https://nodejs.org/en/blog/release/v26.14.0), published
+on 2026-11-30. Re-check patch status before deployment rather than assuming it remains current.
 
 **Alternatives considered**: Node 24 maintenance LTS is supported but older; current/alpha
 Node releases are not an LTS production choice.

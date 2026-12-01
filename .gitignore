@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+src/public/stylesheets/application.css
+playwright-report/
+test-results/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

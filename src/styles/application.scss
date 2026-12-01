@@ -1,0 +1,52 @@
+@use "govuk-frontend/dist/govuk/index" with (
+  $govuk-font-family: ("Atkinson Hyperlegible", Arial, sans-serif),
+  $govuk-include-default-font-face: false,
+  $govuk-functional-colours: (
+    brand: #51352d,
+    template-background: #f3efe9,
+    surface-background: #f3efe9,
+    link: #174a3b,
+    link-hover: #10372c,
+    link-visited: #51352d
+  )
+);
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+}
+
+.govuk-generic-header {
+  background-color: #51352d;
+}
+
+.govuk-phase-banner__content__tag {
+  background-color: #51352d;
+  color: #ffffff;
+}
+
+.fictional-data-warning {
+  border-left: 0.4rem solid #51352d;
+  margin: 1rem 0 2rem;
+  padding: 0.75rem 1rem;
+  background: #f3efe9;
+}
+
+.fictional-data-warning p:last-child {
+  margin-bottom: 0;
+}
+
+.office-list {
+  margin-top: 2rem;
+}
